@@ -232,14 +232,14 @@ def edits_for(ident: dict) -> list[Edit]:
         ),
         Edit(
             "subprojects/frida-core/src/linux/frida-helper-process.vala",
-            'helper32 = make_temporary_helper ("frida-helper-32", blob32.data);',
-            f'helper32 = make_temporary_helper ("{helper}-32", blob32.data);',
+            'helper32 = make_helper ("frida-helper-32", blob32);',
+            f'helper32 = make_helper ("{helper}-32", blob32);',
             1,
         ),
         Edit(
             "subprojects/frida-core/src/linux/frida-helper-process.vala",
-            'helper64 = make_temporary_helper ("frida-helper-64", blob64.data);',
-            f'helper64 = make_temporary_helper ("{helper}-64", blob64.data);',
+            'helper64 = make_helper ("frida-helper-64", blob64);',
+            f'helper64 = make_helper ("{helper}-64", blob64);',
             1,
         ),
         # --- exported agent symbol (not "main") ---
